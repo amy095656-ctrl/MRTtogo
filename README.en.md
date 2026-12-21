@@ -4,6 +4,12 @@
 
 Week 4 assignment for a SwiftUI course. Not sure where to go this weekend? Tap once to draw a random Taipei MRT station and get nearby sights and food.
 
+## Screenshots
+
+| A random station | Draw again | Food and next stop |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/mrt_1.jpg" width="240"> | <img src="docs/screenshots/mrt_2.jpg" width="240"> | <img src="docs/screenshots/mrt_3.jpg" width="240"> |
+
 ## Features
 
 - Tap the button to draw a random station. Five stations are included, each on a different line: Xiangshan, Taipei City Hall, Jingmei, Taipei Zoo and Xingtian Temple.

@@ -4,6 +4,12 @@
 
 SwiftUI 課程第 4 週作業。不知道週末去哪？按一下，隨機抽一個臺北捷運站，帶你去附近的景點和美食。
 
+## 畫面
+
+| 隨機抽到一站 | 換一站再抽 | 美食與下一站 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/mrt_1.jpg" width="240"> | <img src="docs/screenshots/mrt_2.jpg" width="240"> | <img src="docs/screenshots/mrt_3.jpg" width="240"> |
+
 ## 功能
 
 - 按下按鈕隨機抽出一站，目前收錄 5 站，各在不同路線：象山站、市政府站、景美站、動物園站、行天宮站。
